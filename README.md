@@ -9,6 +9,7 @@ This repository explains how [Orbit](https://orbitdiscuss.com) works behind the 
 
 | Document | What it covers |
 | --- | --- |
+| [Glossary](glossary.md) | A quick guide to the words you see in Orbit |
 | [Community guidelines](guidelines.md) | What you can and can't post, in plain language |
 | [Moderation](moderation.md) | Automatic checks, reports, decisions and appeals |
 | [Ranking](ranking.md) | How Hot, New, Top, Rising, For You and comment sorting work |
